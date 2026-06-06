@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eco Air & Plumbing | Las Vegas HVAC & Plumbing Experts | 702-718-3333</title>
+  <meta name="description" content="Las Vegas #1 HVAC & Plumbing company. Same-day service, 5-star rated, flat-rate pricing. AC repair, heating, plumbing. Call 702-718-3333 anytime." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <div class="announcement-inner">
+    <span class="pulse-dot"></span>
+    <strong>24/7 Emergency Service Available</strong>
+    &nbsp;—&nbsp; Same-day repairs &amp; installs &nbsp;|&nbsp;
+    <a href="tel:7027183333">📞 702-718-3333</a>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="#" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="20" fill="url(#logoGrad)"/>
+          <path d="M20 8C20 8 12 14 12 22C12 26.4 15.6 30 20 30C24.4 30 28 26.4 28 22C28 14 20 8 20 8Z" fill="white" opacity="0.9"/>
+          <path d="M17 22C17 20.3 18.3 19 20 19C21.7 19 23 20.3 23 22C23 23.7 21.7 25 20 25C18.3 25 17 23.7 17 22Z" fill="url(#logoGrad)"/>
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#059669"/>
+              <stop offset="100%" stop-color="#0284c7"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-main">EcoAir</span>
+        <span class="logo-sub">& Plumbing</span>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="tel:7027183333" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        702-718-3333
+      </a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#services" onclick="closeMobileMenu()">Services</a></li>
+      <li><a href="#why-us" onclick="closeMobileMenu()">Why Us</a></li>
+      <li><a href="#reviews" onclick="closeMobileMenu()">Reviews</a></li>
+      <li><a href="#faq" onclick="closeMobileMenu()">FAQ</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+      <li><a href="tel:7027183333" class="mobile-cta">📞 Call 702-718-3333</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+    <div class="hero-grid"></div>
+  </div>
+
+  <div class="container hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Las Vegas's Most Trusted HVAC &amp; Plumbing
+    </div>
+
+    <h1 class="hero-title">
+      When Vegas Heat<br/>
+      <span class="gradient-text">Hits Hard</span>,<br/>
+      We Fix It <span class="gradient-text">Fast</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      Same-day service · Flat-rate pricing · 5-star rated · Licensed &amp; insured<br/>
+      Serving the entire Las Vegas Valley since day one.
+    </p>
+
+    <div class="hero-actions">
+      <a href="tel:7027183333" class="btn btn-primary btn-lg">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        Call Now — Free Quote
+      </a>
+      <a href="#services" class="btn btn-ghost btn-lg">
+        See Our Services
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-item">
+        <div class="trust-stars">★★★★★</div>
+        <span>5-Star Rated</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#059669"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        <span>Licensed &amp; Insured</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#059669"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        <span>Satisfaction Guaranteed</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#059669"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+        <span>24/7 Emergency</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Cards -->
+  <div class="hero-float-card float-card-1">
+    <div class="float-card-icon">❄️</div>
+    <div>
+      <strong>AC Repaired</strong>
+      <span>Today, same-day</span>
+    </div>
+  </div>
+  <div class="hero-float-card float-card-2">
+    <div class="float-card-icon">⭐</div>
+    <div>
+      <strong>500+ Reviews</strong>
+      <span>All 5-star</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section class="stats-band">
+  <div class="container stats-grid">
+    <div class="stat-item">
+      <div class="stat-number" data-target="15000">0</div>
+      <div class="stat-label">Happy Customers</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="98">0</div>
+      <div class="stat-label">% Same-Day Completion</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="500">0</div>
+      <div class="stat-label">5-Star Reviews</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="24">0</div>
+      <div class="stat-label">Hours/Day Emergency Line</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">What We Do</div>
+      <h2 class="section-title">Complete Home Comfort Solutions</h2>
+      <p class="section-subtitle">From scorching summers to chilly winters — and everything in between — we keep your Las Vegas home comfortable year-round.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card service-card-featured">
+        <div class="service-card-glow"></div>
+        <div class="service-icon-wrap">
+          <div class="service-icon">❄️</div>
+        </div>
+        <h3>Air Conditioning</h3>
+        <p>When your AC dies in 115° Vegas heat, every minute counts. We dispatch fast, diagnose on the spot, and fix it right — same day, guaranteed.</p>
+        <ul class="service-list">
+          <li>AC Repair &amp; Diagnostics</li>
+          <li>New System Installation</li>
+          <li>Tune-ups &amp; Maintenance</li>
+          <li>Emergency 24/7 Service</li>
+          <li>Ductwork &amp; Air Quality</li>
+        </ul>
+        <a href="tel:7027183333" class="service-cta">Book AC Service →</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon-wrap">
+          <div class="service-icon">🔥</div>
+        </div>
+        <h3>Heating</h3>
+        <p>When desert nights turn cold, your heater needs to work. Our technicians handle all brands and keep you warm when it matters most.</p>
+        <ul class="service-list">
+          <li>Furnace Repair &amp; Replacement</li>
+          <li>Heat Pump Services</li>
+          <li>Annual Tune-ups</li>
+          <li>Thermostat Upgrades</li>
+        </ul>
+        <a href="tel:7027183333" class="service-cta">Book Heating Service →</a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon-wrap">
+          <div class="service-icon">🔧</div>
+        </div>
+        <h3>Plumbing</h3>
+        <p>Leaks, clogs, gas lines — we handle it all. Our licensed plumbers respond fast and fix it right the first time, every time.</p>
+        <ul class="service-list">
+          <li>Drain Cleaning</li>
+          <li>Water Leak Repair</li>
+          <li>Gas Line Services</li>
+          <li>Water Heater Install/Repair</li>
+        </ul>
+        <a href="tel:7027183333" class="service-cta">Book Plumbing Service →</a>
+      </div>
+
+    </div>
+
+    <div class="services-bottom">
+      <div class="emergency-banner">
+        <div class="emergency-icon">🚨</div>
+        <div>
+          <strong>24/7 Emergency Service</strong>
+          <span>HVAC or plumbing emergency? We answer the phone day or night.</span>
+        </div>
+        <a href="tel:7027183333" class="btn btn-white">Call Now: 702-718-3333</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us section" id="why-us">
+  <div class="container">
+    <div class="why-us-inner">
+      <div class="why-us-content">
+        <div class="section-tag">Why EcoAir</div>
+        <h2 class="section-title">Vegas Trusts Us For Good Reason</h2>
+        <p class="section-subtitle">We're not a call center. We're your neighbors — and we treat your home like ours.</p>
+
+        <div class="features-list">
+          <div class="feature-item">
+            <div class="feature-icon">💰</div>
+            <div>
+              <h4>Flat-Rate Pricing</h4>
+              <p>No surprises, no hidden fees. You'll know the price before we start. Period.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <div>
+              <h4>Same-Day Service</h4>
+              <p>98% of jobs completed the same day. Because waiting is not an option in Vegas summers.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🛡️</div>
+            <div>
+              <h4>100% Satisfaction Guarantee</h4>
+              <p>If you're not happy, we make it right. No questions asked. It's that simple.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🏆</div>
+            <div>
+              <h4>Expert Technicians</h4>
+              <p>Fully licensed, background-checked pros with years of experience in Las Vegas's extreme climate.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-us-visual">
+        <div class="guarantee-card">
+          <div class="guarantee-badge">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="48" fill="none" stroke="white" stroke-width="2" opacity="0.3"/>
+              <path d="M50 5L60 35L90 35L67 55L75 85L50 68L25 85L33 55L10 35L40 35Z" fill="white" opacity="0.15"/>
+            </svg>
+            <div class="guarantee-inner">
+              <div class="guarantee-number">100%</div>
+              <div class="guarantee-text">Satisfaction<br/>Guaranteed</div>
+            </div>
+          </div>
+          <div class="guarantee-details">
+            <div class="gd-item">
+              <span class="gd-check">✓</span>
+              <span>Licensed &amp; Insured in Nevada</span>
+            </div>
+            <div class="gd-item">
+              <span class="gd-check">✓</span>
+              <span>Background-checked technicians</span>
+            </div>
+            <div class="gd-item">
+              <span class="gd-check">✓</span>
+              <span>Flat-rate upfront pricing</span>
+            </div>
+            <div class="gd-item">
+              <span class="gd-check">✓</span>
+              <span>24/7 emergency availability</span>
+            </div>
+            <div class="gd-item">
+              <span class="gd-check">✓</span>
+              <span>Same-day service guarantee</span>
+            </div>
+            <div class="gd-item">
+              <span class="gd-check">✓</span>
+              <span>All major brands serviced</span>
+            </div>
+          </div>
+          <a href="tel:7027183333" class="btn btn-white btn-full">Schedule Service Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">Service In 3 Simple Steps</h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-number">01</div>
+        <div class="step-icon">📞</div>
+        <h3>Call or Book Online</h3>
+        <p>Reach us anytime at 702-718-3333. Tell us what's wrong and we'll get you scheduled — often the same day.</p>
+      </div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">
+        <div class="step-number">02</div>
+        <div class="step-icon">🔍</div>
+        <h3>We Diagnose &amp; Quote</h3>
+        <p>Our tech arrives, diagnoses the problem, and gives you a clear flat-rate price. No pressure, no surprises.</p>
+      </div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">
+        <div class="step-number">03</div>
+        <div class="step-icon">✅</div>
+        <h3>Fixed Right, Same Day</h3>
+        <p>You approve, we fix it. Clean, fast, and backed by our 100% satisfaction guarantee.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Customer Reviews</div>
+      <h2 class="section-title">Don't Take Our Word For It</h2>
+      <div class="reviews-summary">
+        <div class="reviews-stars">★★★★★</div>
+        <span class="reviews-score">5.0</span>
+        <span class="reviews-count">500+ Reviews on Google</span>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">M</div>
+          <div>
+            <div class="reviewer-name">Maria T.</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <div class="google-badge">G</div>
+        </div>
+        <p>"My AC went out on the hottest day of the year — 118°F. EcoAir answered immediately and had a tech at my house within 2 hours. Fixed same day. These guys are lifesavers. Literally."</p>
+        <div class="review-date">2 weeks ago</div>
+      </div>
+
+      <div class="review-card review-card-featured">
+        <div class="review-header">
+          <div class="reviewer-avatar">J</div>
+          <div>
+            <div class="reviewer-name">James R.</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <div class="google-badge">G</div>
+        </div>
+        <p>"Third time using EcoAir and they never disappoint. Upfront pricing, no BS. Tech was professional, explained everything, and had our heater running in under an hour. Highly recommend to anyone in Vegas."</p>
+        <div class="review-date">1 month ago</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">S</div>
+          <div>
+            <div class="reviewer-name">Sandra K.</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <div class="google-badge">G</div>
+        </div>
+        <p>"Had a plumbing leak under my kitchen sink. Called at 8pm and they came out next morning. Fixed the leak, cleaned up, and charged exactly what they quoted. Zero surprises. Will use again!"</p>
+        <div class="review-date">3 weeks ago</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">D</div>
+          <div>
+            <div class="reviewer-name">David L.</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <div class="google-badge">G</div>
+        </div>
+        <p>"Best HVAC company in Vegas, period. They replaced our entire AC system — gave us multiple options at different price points, helped us pick the right one, and finished the install in one day."</p>
+        <div class="review-date">2 months ago</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">R</div>
+          <div>
+            <div class="reviewer-name">Rosa M.</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <div class="google-badge">G</div>
+        </div>
+        <p>"Called them for a drain clog at 11pm. They picked up! Tech arrived in 90 minutes and had it unclogged fast. That's real 24/7 service. I'm a customer for life."</p>
+        <div class="review-date">1 week ago</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-avatar">T</div>
+          <div>
+            <div class="reviewer-name">Tom W.</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <div class="google-badge">G</div>
+        </div>
+        <p>"These guys are honest — I can't stress that enough. Got 3 quotes for a new HVAC system. EcoAir's was fair AND they explained exactly what I needed without overselling. That earned my trust."</p>
+        <div class="review-date">5 weeks ago</div>
+      </div>
+    </div>
+
+    <div class="reviews-cta">
+      <a href="tel:7027183333" class="btn btn-primary btn-lg">Join 15,000+ Happy Customers</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREAS -->
+<section class="areas section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Service Areas</div>
+      <h2 class="section-title">We Cover All of Las Vegas Valley</h2>
+    </div>
+    <div class="areas-grid">
+      <div class="area-chip">Las Vegas</div>
+      <div class="area-chip">Henderson</div>
+      <div class="area-chip">North Las Vegas</div>
+      <div class="area-chip">Summerlin</div>
+      <div class="area-chip">Spring Valley</div>
+      <div class="area-chip">Enterprise</div>
+      <div class="area-chip">Whitney</div>
+      <div class="area-chip">Paradise</div>
+      <div class="area-chip">Boulder City</div>
+      <div class="area-chip">Anthem</div>
+      <div class="area-chip">Green Valley</div>
+      <div class="area-chip">Sunrise Manor</div>
+    </div>
+    <p class="areas-note">Not sure if we service your area? Call us — we probably do. <a href="tel:7027183333">702-718-3333</a></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Common Questions</h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How quickly can you get to my home?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>We offer same-day service for most calls. In many cases, we can have a technician at your home within 1–2 hours. For true emergencies, we're available 24/7 — call 702-718-3333 any time.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Do you offer free estimates?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes — we provide free quotes before any work begins. Our flat-rate pricing means the price you're quoted is the price you pay. No hidden fees or surprise charges, ever.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What brands of AC systems do you service?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>We service all major HVAC brands including Carrier, Trane, Lennox, Rheem, Goodman, American Standard, Bryant, York, and many more. If it has a thermostat, we can fix it.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Is EcoAir licensed and insured?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Absolutely. We are fully licensed with the State of Nevada and carry comprehensive liability insurance. All our technicians are background-checked and professionally trained.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What does your satisfaction guarantee include?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>If you're not 100% satisfied with our work, we'll come back and make it right at no charge. We stand behind every job we do — no fine print, no runaround.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Do you offer financing options?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes! We understand a new HVAC system is a big investment. Ask our team about flexible financing options that let you get the comfort you need today and pay over time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Ready to Get Your Comfort Back?</h2>
+        <p>Whether it's an emergency or you're planning ahead, we're here to help. Reach out any way that works for you.</p>
+
+        <div class="contact-methods">
+          <a href="tel:7027183333" class="contact-method">
+            <div class="contact-method-icon">📞</div>
+            <div>
+              <strong>Call or Text</strong>
+              <span>702-718-3333</span>
+            </div>
+          </a>
+          <a href="mailto:Admin@EcoAirLV.com" class="contact-method">
+            <div class="contact-method-icon">✉️</div>
+            <div>
+              <strong>Email Us</strong>
+              <span>Admin@EcoAirLV.com</span>
+            </div>
+          </a>
+          <div class="contact-method">
+            <div class="contact-method-icon">🕐</div>
+            <div>
+              <strong>Hours</strong>
+              <span>24/7 Emergency · Mon–Sat 7am–8pm</span>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-icon">📍</div>
+            <div>
+              <strong>Service Area</strong>
+              <span>Las Vegas Valley, NV</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" onsubmit="handleFormSubmit(event)">
+          <h3>Request a Free Quote</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name *</label>
+              <input type="text" placeholder="John" required />
+            </div>
+            <div class="form-group">
+              <label>Last Name *</label>
+              <input type="text" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="(702) 000-0000" required />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="john@example.com" />
+          </div>
+          <div class="form-group">
+            <label>Service Needed *</label>
+            <select required>
+              <option value="">Select a service...</option>
+              <option>AC Repair</option>
+              <option>AC Installation</option>
+              <option>AC Tune-up / Maintenance</option>
+              <option>Heating Repair</option>
+              <option>Heating Installation</option>
+              <option>Plumbing Repair</option>
+              <option>Drain Cleaning</option>
+              <option>Water Heater</option>
+              <option>Emergency Service</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Tell Us More</label>
+            <textarea placeholder="Describe the issue or what you need..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full btn-lg">
+            Get My Free Quote →
+          </button>
+          <p class="form-disclaimer">We'll contact you within 15 minutes during business hours.</p>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <div class="success-icon">✅</div>
+          <h3>Request Received!</h3>
+          <p>We'll call you back within 15 minutes. For immediate assistance, call <a href="tel:7027183333">702-718-3333</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="final-cta-bg">
+    <div class="cta-orb cta-orb-1"></div>
+    <div class="cta-orb cta-orb-2"></div>
+  </div>
+  <div class="container final-cta-content">
+    <h2>Don't Suffer in the Vegas Heat</h2>
+    <p>Call now for fast, honest, guaranteed service. We answer 24/7.</p>
+    <a href="tel:7027183333" class="btn btn-white btn-xl">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      Call 702-718-3333 Now
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="20" fill="url(#footerLogoGrad)"/>
+              <path d="M20 8C20 8 12 14 12 22C12 26.4 15.6 30 20 30C24.4 30 28 26.4 28 22C28 14 20 8 20 8Z" fill="white" opacity="0.9"/>
+              <path d="M17 22C17 20.3 18.3 19 20 19C21.7 19 23 20.3 23 22C23 23.7 21.7 25 20 25C18.3 25 17 23.7 17 22Z" fill="url(#footerLogoGrad)"/>
+              <defs>
+                <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#059669"/>
+                  <stop offset="100%" stop-color="#0284c7"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-main">EcoAir</span>
+            <span class="logo-sub">& Plumbing</span>
+          </div>
+        </a>
+        <p>Las Vegas's most trusted HVAC &amp; plumbing company. 5-star rated, same-day service, flat-rate pricing.</p>
+        <a href="tel:7027183333" class="footer-phone">📞 702-718-3333</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">AC Repair</a></li>
+          <li><a href="#services">AC Installation</a></li>
+          <li><a href="#services">AC Tune-up</a></li>
+          <li><a href="#services">Heating Repair</a></li>
+          <li><a href="#services">Furnace Service</a></li>
+          <li><a href="#services">Plumbing</a></li>
+          <li><a href="#services">Drain Cleaning</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why-us">About Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="tel:7027183333">Emergency Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:7027183333">702-718-3333</a></li>
+          <li><a href="mailto:Admin@EcoAirLV.com">Admin@EcoAirLV.com</a></li>
+          <li>Las Vegas Valley, NV</li>
+          <li>Mon–Sat: 7am – 8pm</li>
+          <li>Emergency: 24/7</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2024 Eco Air &amp; Plumbing LLC. All rights reserved. | Licensed &amp; Insured in Nevada</p>
+      <div class="footer-badges">
+        <span class="footer-badge">⭐ 5-Star Rated</span>
+        <span class="footer-badge">🛡️ Licensed &amp; Insured</span>
+        <span class="footer-badge">✅ Satisfaction Guaranteed</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Call Button (mobile) -->
+<a href="tel:7027183333" class="float-call-btn" aria-label="Call Now">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
